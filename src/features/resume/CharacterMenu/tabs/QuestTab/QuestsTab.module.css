@@ -1,0 +1,96 @@
+.questTab {
+
+}
+
+.questWindow {
+    display: flex;
+    flex-direction: column;
+    /* gap: 16px; */
+    min-height: 420px;
+}
+
+.questHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 20px 16px;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.questHeading {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.eyebrow {
+    color: var(--color-active);
+    font-family: var(--font-mono);
+    font-size: 9px;
+    font-weight: 600px;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+}
+
+.questHeading h2 {
+    margin: 0;
+    color: var(--color-text);
+    font-family: var(--font-mono);
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: 0.8px;
+    /* text-transform: uppercase; */
+}
+
+.questBody {
+    display: grid;
+    grid-template-columns: minmax(220px, 0.75fr) minmax(0, 1.75fr);
+    gap: 16px;
+    flex: 1;
+    min-height: 0;
+    padding: 16px;
+}
+
+.questList {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    min-width: 0px;
+    background: var(--color-background);
+}
+
+.filterBar {
+    display: flex;
+    justify-content: flex-start;
+    gap: 4px;
+}
+
+.filterBar .filterButton {
+    display: flex;
+    padding: 8px 12px;
+    background: var(--color-background);
+    color: var(--color-muted);
+    border-color: var(--color-border);
+
+    font-family: var(--font-mono);
+    text-transform: uppercase;
+    font-size: 12px;
+    letter-spacing: 0.8px;
+}
+
+.filterBar .filterButton:hover {
+    background: var(--color-background);
+}
+
+.filterBar .filterButton:active {
+    background: var(--color-accent-subtle);
+    color: var(--color-text);
+}
+
+.filterBar .filterButton.selected {
+    background: var(--color-accent-soft);
+    border-color: var(--color-accent-subtle);
+    color: var(--color-accent);
+}

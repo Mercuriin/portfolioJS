@@ -1,0 +1,70 @@
+.badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+
+    padding: 0.3rem 0.55rem;
+
+    border: 1px solid transparent;
+    border-radius: 6px;
+
+    font-family: var(--font-mono);
+    font-size: 8px;
+    letter-spacing: 0.8px;
+    color: #91a1b1;
+    text-transform: uppercase;
+    
+    white-space: nowrap;
+    /* cursor: pointer; */
+    /* transition: 
+        background-color 180ms ease,
+        border-color 180ms ease,
+        color 180ms ease,
+        transform 180ms ease; */
+}
+
+.badge:hover {
+
+}
+
+.info {
+    background: var(--color-info-bg);
+    color: var(--color-info);
+}
+
+.info:hover {
+
+}
+
+.success {
+    background: var(--color-success-bg);
+    color: var(--color-success);
+}
+
+.success:hover {
+
+}
+
+.warning {
+    background: var(--color-warning-bg);
+    color: var(--color-warning);
+}
+
+.warning:hover {
+
+}
+
+.neutral {
+    background: var(--color-neutral-bg);
+    color: var(--color-neutral);
+}
+
+.neutral:hover {
+
+}
+
+.error {
+    background-color: var(--color-error-bg);
+    color: var(--color-error);
+}

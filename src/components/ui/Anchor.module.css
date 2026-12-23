@@ -1,0 +1,28 @@
+.link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+
+    /* padding: 0.75rem 1.25rem; */
+
+    font-family: inherit;
+    font-size: 0.8rem;
+    font-weight: 600;
+
+    transition: 
+        color 180ms ease;
+}
+
+.default {
+    color: var(--color-muted);
+}
+
+.muted {
+    color: var(--color-subtle);
+}
+
+.default:hover,
+.muted:hover {
+    color: var(--color-accent);
+}

@@ -1,0 +1,161 @@
+.carousel {
+    width: 100%;
+}
+
+.viewport {
+    position: relative;
+    cursor: grab;
+    width: 100%;
+    touch-action: pan-y;
+    user-select: none;
+}
+
+.viewport:active {
+    cursor: grabbing;
+}
+
+.content {
+    width: 100%;
+}
+
+.navigation {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    pointer-events: none;
+}
+
+
+.progress::-webkit-progress-bar {
+    background: var(--color-active-bg)
+}
+
+.progress::-webkit-progress-value {
+    background: var(--color-accent-subtle)
+}
+
+.active::-moz-progress-bar {
+    background: var(--color-accent-subtle)
+}
+
+.navigation button {
+    pointer-events: auto;
+}
+
+.info {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    width: 100%;
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: var(--color-muted);
+    text-transform: uppercase;
+    padding-bottom: 16px;
+}
+
+.controlBar {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    gap: 8px;
+    width: 100%;
+    opacity: 0;
+    padding: 16px;
+    
+    transition: opacity 180ms ease;
+    pointer-events: none;
+}
+
+.controlButtons {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    pointer-events: auto;
+}
+
+.viewport:hover .controlBar,
+.viewport:focus-within .controlBar {
+    opacity: 1;
+}
+
+.slideStage {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    width: 100%;
+    overflow: hidden;
+}
+
+.slideLayer {
+    grid-column: 1;
+    grid-row: 1;
+    width: 100%;
+    min-width: 0;
+    will-change: transform;
+}
+
+.exitLeft {
+    animation: exitLeft 700ms ease-in-out forwards;
+}
+
+.exitRight {
+    animation: exitRight 700ms ease-in-out forwards;
+}
+
+.enterLeft {
+    animation: enterLeft 700ms ease-in-out forwards;
+}
+
+.enterRight {
+    animation: enterRight 700ms ease-in-out forwards;
+}
+
+@keyframes enterRight {
+    from {
+        transform: translateX(var(--start-x));
+    }
+    to {
+        transform: translateX(0);
+    }
+}
+
+@keyframes enterLeft {
+    from {
+        transform: translateX(var(--start-x));
+    }
+    to {
+        transform: translateX(0);
+    }
+}
+
+@keyframes exitRight {
+    from {
+        transform: translateX(var(--start-x));
+    }
+    to {
+        transform: translateX(100%);
+    }
+}
+
+@keyframes exitLeft {
+    from {
+        transform: translateX(var(--start-x));
+    }
+    to {
+        transform: translateX(-100%);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .exitLeft,
+    .exitRight,
+    .enterLeft,
+    .enterRight {
+        animation-duration: 0.01ms;
+    }
+}
