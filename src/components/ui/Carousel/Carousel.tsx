@@ -1,8 +1,7 @@
-import { Children, isValidElement, useEffect, useRef, useState } from "react";
+import { Children, useCallback, useEffect, useRef, useState } from "react";
 import { ProgressBar } from "../ProgressBar";
 import styles from "./Carousel.module.css";
 import { Button } from "../Button";
-import type { CarouselSlideProps } from "./CarouselSlide";
 
 type CarouselProps = React.HTMLAttributes<HTMLDivElement> & {
     autoAdvance?: boolean;
@@ -26,7 +25,7 @@ export function Carousel({
     const [isPaused, setIsPaused] = useState(false);
     const [isGrabbing, setIsGrabbing] = useState(false);
     const [dragOffset, setDragOffset] = useState(0);
-    const [elapsedTime, setElapsedTime] = useState(0);
+    // const [elapsedTime, setElapsedTime] = useState(0);
     const [transition, setTransition] = useState<SlideTransition | null>(null);
     const [snapBackDirection, setSnapBackDirection] = useState<"next" | "previous" | null>(null);
     const [isSnappingBack, setIsSnappingBack] = useState(false);
@@ -34,6 +33,7 @@ export function Carousel({
         () => window.matchMedia("(prefers-reduces-motion: reduce").matches
     );
 
+    const elapsedTimeRef = useRef(0);
     const dragStartX = useRef<number | null>(null);
     const dragCurrentX = useRef<number | null>(null);
     
@@ -47,26 +47,19 @@ export function Carousel({
     //     ? activeSlide.props.title
     //     : "";
 
-    function goToNext() {
-        if (isInteractionLocked || slides.length <= 1) return;
-
-        changeSlide((currentIdx + 1 ) % slides.length, "next");
-    }
-
-    function goToPrevious() {
-        if (isInteractionLocked || slides.length <= 1) return;
-
-        changeSlide((currentIdx - 1 + slides.length) % slides.length, "previous");
-    }
-
     function togglePause() {
         setIsPaused(previous => !previous);
     }
 
-    function changeSlide(nextIdx : number, direction: "next" | "previous", startOffset = 0) {
+    const changeSlide = useCallback((
+        nextIdx : number, 
+        direction: "next" | "previous", 
+        startOffset = 0
+    ) => {
         if (isInteractionLocked) return;
 
-        setElapsedTime(0);
+        elapsedTimeRef.current = 0;
+        // setElapsedTime(0);
         setProgress(0);
 
         setTransition({
@@ -76,7 +69,20 @@ export function Carousel({
             startOffset
         });
         // setCurrentIdx(nextIdx);
+    }, [isInteractionLocked, currentIdx]);
+
+    const goToNext = useCallback(() => {
+        if (isInteractionLocked || slides.length <= 1) return;
+
+        changeSlide((currentIdx + 1 ) % slides.length, "next");
+    }, [isInteractionLocked, slides.length, currentIdx, changeSlide]);
+
+    function goToPrevious() {
+        if (isInteractionLocked || slides.length <= 1) return;
+
+        changeSlide((currentIdx - 1 + slides.length) % slides.length, "previous");
     }
+
 
     useEffect(() => {
         const duration = 10000;
@@ -87,12 +93,13 @@ export function Carousel({
             return;
         }
 
-        const startTime = performance.now() - elapsedTime;
+        const startTime = performance.now() - elapsedTimeRef.current;
 
         const interval = setInterval(() => {
             const elapsed = performance.now() - startTime;
 
-            setElapsedTime(elapsed);
+            elapsedTimeRef.current = elapsed
+            // setElapsedTime(elapsed);
             setProgress(Math.min((elapsed / duration) * 100, 100));
 
             if (elapsed >= duration) {
@@ -104,7 +111,7 @@ export function Carousel({
         return () => {
             clearInterval(interval);
         };
-    }, [currentIdx, autoAdvance, slides.length, isPaused, isGrabbing, isSnappingBack, transition]);
+    }, [currentIdx, autoAdvance, slides.length, isPaused, isGrabbing, isSnappingBack, transition, goToNext]);
 
     useEffect(() => {
         const mediaQuery = window.matchMedia("(prefers-redurced-motion: reduce)");

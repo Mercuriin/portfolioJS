@@ -29,7 +29,7 @@ export function Tabs({tabs, defaultTab} : TabProps) {
             (tab) => tab.id === activeTab
         );
 
-        let nextIndex = currentIndex;
+        let nextIndex: number;
 
         switch (event.key) {
             case "ArrowRight":
