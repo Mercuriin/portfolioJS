@@ -7,6 +7,7 @@ export function RiibirthSlide() {
         <article className="project-card">
             <div className="project-preview">
                 <img className="preview-artwork" src={artwork}></img>
+                <span className="artwork-disclaimer">AI-generated artwork - not representative of the final game. Just for shamelessly generating attention.</span>
             </div>
 
             <div className="project-information">

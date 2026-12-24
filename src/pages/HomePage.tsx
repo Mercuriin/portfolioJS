@@ -152,6 +152,9 @@ function FeaturedWork() {
         <CarouselSlide title='RoadBound'>
           <RoadBoundSlide/>
         </CarouselSlide>
+        <CarouselSlide title='Underbrewed'>
+          <UnderbrewedSlide/>
+        </CarouselSlide>
         <CarouselSlide title='LighthouseKeeper'>
           <LighthouseKeeperSlide/>
         </CarouselSlide>
@@ -160,9 +163,6 @@ function FeaturedWork() {
         </CarouselSlide>
         <CarouselSlide title='Elemates'>
           <ElematesSlide/>
-        </CarouselSlide>
-        <CarouselSlide title='Underbrewed'>
-          <UnderbrewedSlide/>
         </CarouselSlide>
         
       </Carousel>

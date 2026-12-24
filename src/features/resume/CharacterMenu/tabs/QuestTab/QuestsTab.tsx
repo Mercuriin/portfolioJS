@@ -32,8 +32,6 @@ export function QuestsTab() {
         "planned",
     ];
 
-    
-
     function handleQuestSelection(questId : string) {
         setSelectedQuestId(questId);
     }

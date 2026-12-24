@@ -1,11 +1,12 @@
 import { Anchor } from "../../../components/ui/Anchor";
-import artwork from "../../../assets/Roadbound_ai_inspo.png";
+import artwork from "../../../assets/roadbound_ai_placeholder.png";
 
 export function RoadBoundSlide() {
     return (
         <article className="project-card">
             <div className="project-preview">
                 <img className="preview-artwork" src={artwork}></img>
+                <span className="artwork-disclaimer">AI-generated artwork - not representative of the final game. Just for shamelessly generating attention.</span>
             </div>
 
             <div className="project-information">
