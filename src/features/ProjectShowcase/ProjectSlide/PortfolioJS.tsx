@@ -78,7 +78,7 @@ export function PortfolioJSSlide() {
                     <span>WEB DESIGN</span>
                 </div>
 
-                <Anchor href="#contact">
+                <Anchor target="_blank" href="https://github.com/Mercuriin/portfolioJS" rel="noopener noreferrer">
                     Follow the project <span aria-hidden="true">↗</span>
                 </Anchor>
             </div>

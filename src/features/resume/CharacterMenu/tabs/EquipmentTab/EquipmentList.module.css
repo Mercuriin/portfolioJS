@@ -1,0 +1,75 @@
+.itemList {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    background: var(--color-background);
+}
+
+.item {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    width: 100%;
+    padding: 14px 16px;
+
+    border: 1px solid linear-gradient(var(--color-border));
+    border-radius: 2px;
+    background: var(--color-background);
+    color: var(--color-text);
+
+    text-align: left;
+    cursor: pointer;
+
+    transition:
+        background-color 180ms ease,
+        border-color 180ms ease;
+}
+
+.item {
+    position: relative;
+    isolation: isolate;
+    border: none;
+    /* background: var(--color-surface); */
+}
+
+/* Gradient outline */
+.item::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    padding: 2px;
+    border-radius: inherit;
+
+    background: linear-gradient(
+        to right,
+        transparent 0%,
+        var(--color-border) 100%
+    );
+
+    -webkit-mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+
+    pointer-events: none;
+}
+
+.item:hover {
+    background: linear-gradient(
+        to right,
+        transparent 0%,
+        var(--color-accent-subtle) 100%
+    );
+}
+
+.selected {
+    border-color: var(--color-accent);
+    background: linear-gradient(
+        to right,
+        transparent 0%,
+        var(--color-surface) 100%
+    );
+}
