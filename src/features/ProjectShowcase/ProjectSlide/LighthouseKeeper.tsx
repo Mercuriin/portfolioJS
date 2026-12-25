@@ -1,54 +1,12 @@
 import { Anchor } from "../../../components/ui/Anchor";
+import artwork from "../../../assets/lighthouse_keeper_ai_placeholder.png";
 
 export function LighthouseKeeperSlide() {
     return (
         <article className="project-card">
             <div className="project-preview">
-                {/* <div className="preview-window">
-                    <div className="preview-toolbar">
-                        <div className="preview-dots">
-                            <span />
-                            <span />
-                            <span />
-                        </div>
-                        <p>LighthouseKeeper / OVERVIEW</p>
-                        <span className="preview-menu">•••</span>
-                    </div>
-
-                    <div className="preview-content">
-                        <div className="preview-welcome">
-                            <p>WORKSPACE OVERVIEW</p>
-                            <span>MONDAY, 09:41</span>
-                        </div>
-
-                        <h3>Your business,<br />under control.</h3>
-
-                        <div className="preview-stats">
-                            <div>
-                                <span>CLIENTS</span>
-                                <strong>024</strong>
-                            </div>
-                            <div>
-                                <span>PROJECTS</span>
-                                <strong>012</strong>
-                            </div>
-                            <div>
-                                <span>REVENUE</span>
-                                <strong>€8.4k</strong>
-                            </div>
-                        </div>
-
-                        <div className="preview-progress">
-                            <div>
-                                <span>PROJECT COMPLETION</span>
-                                <strong>72%</strong>
-                            </div>
-                            <div className="progress-track">
-                                <span />
-                            </div>
-                        </div>
-                    </div>
-                </div> */}
+                <img className="preview-artwork" src={artwork}></img>
+                <span className="artwork-disclaimer">AI-generated artwork - not representative of the final game. Just for shamelessly generating attention.</span>
             </div>
 
             <div className="project-information">

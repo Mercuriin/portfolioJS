@@ -1,0 +1,10 @@
+.skillTree {
+    position: relative;
+    width: 1400px;
+    height: 800px;
+}
+
+.nodePosition {
+    position: absolute;
+    transform: translate(-50%, -50%);
+}

@@ -1,5 +1,5 @@
-import { EquipmentCategoryNavigation } from "./EquipmentCategoryNavigation";
 import styles from "./EquipmentTab.module.css";
+import { EquipmentCategoryNavigation } from "./EquipmentCategoryNavigation";
 import { type EquipmentCategory, type CategoryOption, equipmentItems } from "./EquipmentData";
 import { useState } from "react";
 import { EquipmentList } from "./EquipmentList";
