@@ -1,0 +1,79 @@
+.viewport {
+    position: relative;
+    width: 100%;
+    height: 600px;
+    overflow: hidden;
+    cursor: grab;
+    background: radial-gradient(var(--color-surface), var(--color-background));
+    border: 1px solid var(--color-border);
+    border-radius: 6px;
+    touch-action: none;
+    user-select: none;
+}
+
+.viewport.dragging {
+    cursor: grabbing;
+}
+
+.transformLayer {
+    position: absolute;
+    width: 1400px;
+    height: 800px;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.controls {
+    position: absolute;
+    z-index: 10;
+    top: 12px;
+    right: 12px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.controls button {
+    padding: 7px 10px;
+    border: 1px solid var(--color-border);
+    border-radius: 4px;
+    background: var(--color-surface);
+    color: var(--color-text);
+    font-family: var(--font-mono);
+    font-size: 10px;
+    cursor: pointer;
+}
+
+.controls button:hover {
+    border-color: var(--color-active);
+    color: var(--color-active);
+}
+
+.overlay {
+    position: absolute;
+    z-index: 20;
+}
+
+.overlayContent {
+    transform-origin: top center;
+    animation: popupReveal 220ms ease-out both;
+}
+
+@keyframes popupReveal {
+    from {
+        opacity: 0;
+        transform: scaleY(0);
+    }
+
+    to {
+        opacity: 1;
+        transform: scaleY(1);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .overlayContent {
+        animation: none;
+    }
+}

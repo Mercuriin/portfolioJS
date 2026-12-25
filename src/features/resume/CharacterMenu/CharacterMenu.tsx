@@ -1,9 +1,9 @@
 import { Tabs, type TabItem } from "../../../components/ui/Tabs/Tabs";
 import styles from "./CharacterMenu.module.css";
 import { EquipmentTab } from "./tabs/EquipmentTab/EquipmentTab";
-import { LogTab } from "./tabs/LogTab";
+import { LogTab } from "./tabs/LogTab/LogTab";
 import { QuestsTab } from "./tabs/QuestTab/QuestsTab";
-import { SkillsTab } from "./tabs/SkillsTab";
+import { SkillsTab } from "./tabs/SkillsTab/SkillsTab";
 
 const tabs: TabItem[] = [
     {
