@@ -55,6 +55,8 @@
     mask-composite: exclude;
 
     pointer-events: none;
+
+    transition: background 180ms ease;
 }
 
 .item:hover {

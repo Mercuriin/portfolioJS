@@ -15,6 +15,7 @@ export type EquipmentItem = {
     description: string;
     experience: EquipmentExperience;
     category: EquipmentCategory;
+    icon: string;
 }
 
 export const equipmentItems : EquipmentItem[] = [
@@ -24,6 +25,7 @@ export const equipmentItems : EquipmentItem[] = [
         description: "A JavaScript library used to build component-based user interfaces",
         experience: "familiar",
         category: "development",
+        icon: "devicon:react",
     },
     {
         id: "typescript",
@@ -31,6 +33,7 @@ export const equipmentItems : EquipmentItem[] = [
         description: "An extension for JavaScript enforcing strong typing",
         experience: "familiar",
         category: "development",
+        icon: "logos:typescript-icon",
     },
     {
         id: "c#",
@@ -38,6 +41,7 @@ export const equipmentItems : EquipmentItem[] = [
         description: "C#",
         experience: "proficient",
         category: "development",
+        icon: "devicon:csharp",
     },
     {
         id: "aseprite",
@@ -45,6 +49,7 @@ export const equipmentItems : EquipmentItem[] = [
         description: "A digital painting software specialized on creating Pixel-Art",
         experience: "proficient",
         category: "design",
+        icon: "vscode-icons:file-type-aseprite",
     },
     {
         id: "git",
@@ -52,6 +57,7 @@ export const equipmentItems : EquipmentItem[] = [
         description: "Git",
         experience: "practiced",
         category: "workflow",
+        icon: "devicon:git",
     },
     {
         id: "godot",
@@ -59,6 +65,7 @@ export const equipmentItems : EquipmentItem[] = [
         description: "Godot",
         experience: "proficient",
         category: "development",
+        icon: "devicon:godot",
     },
     {
         id: "figma",
@@ -66,6 +73,7 @@ export const equipmentItems : EquipmentItem[] = [
         description: "Figma",
         experience: "familiar",
         category: "design",
+        icon: "devicon:figma",
     },
     {
         id: "sql",
@@ -73,5 +81,6 @@ export const equipmentItems : EquipmentItem[] = [
         description: "SQL",
         experience: "learning",
         category: "infrastructure",
+        icon: "griddy-icons:sql",
     },
 ]

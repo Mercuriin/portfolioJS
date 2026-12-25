@@ -20,10 +20,12 @@
     text-transform: uppercase;
     font-size: 12px;
     letter-spacing: 0.8px;
+
 }
 
 .categoryBar .categoryButton:hover {
-    background: var(--color-background);
+    background: var(--color-accent-soft);
+    transform: none;
 }
 
 .categoryBar .categoryButton:active {

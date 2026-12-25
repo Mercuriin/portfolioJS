@@ -1,3 +1,4 @@
+import { Icon } from "@iconify/react";
 import { Badge } from "../../../../../components/ui/Badge";
 import { type EquipmentItem } from "./EquipmentData";
 import styles from "./EquipmentDetails.module.css";
@@ -24,9 +25,19 @@ export function EquipmentDetails({
                 <Badge>{selectedItem.experience}</Badge>
             </div>
 
-            <div className={styles.detailsDescription}>
-                <h2>{selectedItem.name}</h2>
-                <p>{selectedItem.description}</p>
+            <div className={styles.detailsBody}>
+                <div className={styles.detailsDescription}>
+                    <h2>{selectedItem.name}</h2>
+                    <p>{selectedItem.description}</p>
+                </div>
+                <div className={styles.detailsIcon}>
+                    {selectedItem.icon === "" ? "" : 
+                    <Icon
+                        icon={selectedItem.icon}
+                        width={128}
+                        height={128}
+                    />}
+                </div>
             </div>
 
             <div className={styles.detailsFooter}>
