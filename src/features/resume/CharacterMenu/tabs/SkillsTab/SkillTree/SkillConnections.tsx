@@ -9,7 +9,7 @@ type SkillConnectionProps = {
 export function SkillConnections({
     connections,
     positions,
-    ...props
+    // ...props
 } : SkillConnectionProps) {
     return (
         <svg

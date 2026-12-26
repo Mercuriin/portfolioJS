@@ -18,9 +18,9 @@ export function SkillTree() {
         (skill) => skill.id === selectedSkillId
     );
 
-    const selectedPosition = skillPositions.find(
-        (position) => position.id === selectedSkillId
-    );
+    // const selectedPosition = skillPositions.find(
+    //     (position) => position.id === selectedSkillId
+    // );
 
     const selectedNodeRef = useRef<HTMLDivElement>(null);
 

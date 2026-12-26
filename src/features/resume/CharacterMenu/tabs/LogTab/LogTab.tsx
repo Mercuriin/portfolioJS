@@ -4,7 +4,7 @@ import { LogDetails } from "./LogDetails";
 import { LogList } from "./LogList";
 import styles from "./LogTab.module.css";
 import { Button } from "../../../../../components/ui/Button";
-import { List, GraduationCap, BriefcaseBusiness, Lightbulb, Icon } from "lucide-react";
+import { List, GraduationCap, BriefcaseBusiness, Lightbulb } from "lucide-react";
 
 type FilterControlsProps = {
     filters: LogFilterOption[];
@@ -33,12 +33,12 @@ export function LogTab() {
         (log) => log.id === selectedLogId
     );
 
-    const filters: (LogType | "all")[] = [
-        "all",
-        "work",
-        "education",
-        "personal",
-    ];
+    // const filters: (LogType | "all")[] = [
+    //     "all",
+    //     "work",
+    //     "education",
+    //     "personal",
+    // ];
 
     function handleLogSelection(questId: string) {
         setSelectedLogId(questId);

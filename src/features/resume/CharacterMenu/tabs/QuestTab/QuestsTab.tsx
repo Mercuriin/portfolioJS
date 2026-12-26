@@ -33,12 +33,12 @@ export function QuestsTab() {
         { id: "planned", label: "Planned", icon: Sprout },
     ];
 
-    const filters: (QuestStatus | "all")[] = [
-        "all",
-        "active",
-        "completed",
-        "planned",
-    ];
+    // const filters: (QuestStatus | "all")[] = [
+    //     "all",
+    //     "active",
+    //     "completed",
+    //     "planned",
+    // ];
 
     function handleQuestSelection(questId : string) {
         setSelectedQuestId(questId);

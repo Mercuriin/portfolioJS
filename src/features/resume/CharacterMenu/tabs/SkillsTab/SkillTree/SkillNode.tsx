@@ -12,7 +12,7 @@ export function SkillNode({
     skill,
     selected = false,
     onSelect,
-    ...props
+    // ...props
 } : SkillNodeProps) {
     return (
         <button 

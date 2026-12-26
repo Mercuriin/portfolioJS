@@ -140,21 +140,21 @@ export function SkillTreeViewport({
         setZoom(boundedZoom);
     }
 
-    function handleWheel(event: React.WheelEvent<HTMLDivElement>) {
-        if (!event.ctrlKey) return;
+    // function handleWheel(event: React.WheelEvent<HTMLDivElement>) {
+    //     if (!event.ctrlKey) return;
 
-        event.preventDefault();
+    //     event.preventDefault();
 
-        const rect = event.currentTarget.getBoundingClientRect();
-        const zoomFactor = Math.exp(-event.deltaY * 0.001);
+    //     const rect = event.currentTarget.getBoundingClientRect();
+    //     const zoomFactor = Math.exp(-event.deltaY * 0.001);
 
-        zoomAtPoint(
-            zoom * zoomFactor,
-            event.clientX,
-            event.clientY,
-            rect
-        );
-    }
+    //     zoomAtPoint(
+    //         zoom * zoomFactor,
+    //         event.clientX,
+    //         event.clientY,
+    //         rect
+    //     );
+    // }
 
     function handleZoomIn() {
         const viewport = viewportRef.current;
