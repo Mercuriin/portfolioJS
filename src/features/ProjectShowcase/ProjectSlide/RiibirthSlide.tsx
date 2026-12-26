@@ -1,5 +1,5 @@
 import { Anchor } from "../../../components/ui/Anchor";
-import artwork from "../../../assets/Riibirth_ai_inspo.png"
+import artwork from "../../../assets/riibirth_placeholder_ai_artwork.png"
 // import styles from "./Slide.module.css";
 
 export function RiibirthSlide() {

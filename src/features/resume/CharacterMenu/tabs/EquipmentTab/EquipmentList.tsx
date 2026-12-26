@@ -1,5 +1,6 @@
 import styles from "./EquipmentList.module.css";
 import type { EquipmentItem } from "./EquipmentData";
+import { Icon } from "@iconify/react";
 
 type EquipmentListProps = {
     items: EquipmentItem[];
@@ -26,7 +27,9 @@ export function EquipmentList({
                     aria-pressed={selectedItemId === item.id}
                     onClick={() => onSelectItem(item.id)}
                 >
+                    
                     <span className={styles.itemTitle}>{item.name}</span>
+                    <Icon className={styles.itemIcon} icon={item.icon}/>
                 </button>
             ))}
         </div>

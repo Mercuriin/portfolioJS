@@ -9,7 +9,7 @@ export const skills: Skill[] = [
         description: "",
         icon: "ant-design:code-outlined",
         relatedProjects: [],
-        nodeType: "category"
+        nodeType: "skill"
     },
     {
         id: "webdev",
@@ -39,7 +39,7 @@ export const skills: Skill[] = [
         description: "",
         icon: "streamline-ultimate:martial-arts-swords-bold",
         relatedProjects: [],
-        nodeType: "category"
+        nodeType: "skill"
     },
     {
         id: "leveldesign",
@@ -49,7 +49,7 @@ export const skills: Skill[] = [
         description: "",
         icon: "material-symbols:landscape-2-edit",
         relatedProjects: [],
-        nodeType: "category"
+        nodeType: "skill"
     },
     {
         id: "wireframing",
@@ -59,7 +59,7 @@ export const skills: Skill[] = [
         description: "",
         icon: "nodo:wireframe",
         relatedProjects: [],
-        nodeType: "category"
+        nodeType: "skill"
     },
     {
         id: "design",
@@ -79,8 +79,28 @@ export const skills: Skill[] = [
         description: "",
         icon: "pixelarticons:pen-square",
         relatedProjects: [],
-        nodeType: "category"
+        nodeType: "skill"
     },
+    {
+        id: "coding",
+        name: "Coding",
+        profession: "game",
+        proficiency: "mastered",
+        nodeType: "perk",
+        description: "",
+        icon: "",
+        relatedProjects: []
+    },
+    {
+        id: "criticalThinking",
+        name: "Critical Thinking",
+        profession: "game",
+        proficiency: "mastered",
+        nodeType: "perk",
+        description: "",
+        icon: "",
+        relatedProjects: []
+    }
 ]
 
 export const skillConnections: SkillConnection[] = [
@@ -111,7 +131,7 @@ export const skillConnections: SkillConnection[] = [
 
 export const skillPositions: SkillPosition[] = [
     // Character — root
-    { id: "character", x: 0, y: -280 },
+    { id: "character", x: 0, y: -200 },
 
     // Web Development — left branch
     { id: "webdev", x: -220, y: -100 },
@@ -126,6 +146,10 @@ export const skillPositions: SkillPosition[] = [
     // Creative Design — right branch
     { id: "design", x: 220, y: -100 },
     { id: "pixelart", x: 420, y: 80 },
+    
+    // Perks
+    // { id: "coding", x: 80, y: -210 },
+    // { id: "criticalThinking", x: -80, y: -210 },
 ];
 
 export type CharacterNodeData = {

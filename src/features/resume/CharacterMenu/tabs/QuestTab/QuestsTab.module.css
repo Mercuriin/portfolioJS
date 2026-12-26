@@ -2,7 +2,8 @@
     display: flex;
     flex-direction: column;
     /* gap: 16px; */
-    min-height: 420px;
+    min-height: 90svh;
+    height: 90svh;
 }
 
 .questHeader {
@@ -82,7 +83,7 @@
 
 .filterBar {
     display: grid;
-    grid-auto-columns: 110px;
+    grid-auto-columns: 130px;
     grid-auto-flow: column;
     gap: 8px;
     width: fit-content;
@@ -114,4 +115,18 @@
     background: var(--color-accent-soft);
     border-color: var(--color-accent-subtle);
     color: var(--color-accent);
+}
+
+.filterIcon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+}
+
+.filterIcon svg {
+    width: 18px;
+    height: 18px;
 }

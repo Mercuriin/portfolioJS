@@ -33,7 +33,7 @@ export function EquipmentTab() {
     }
 
     return(
-        <div className={styles.equipmentWindow}>
+        <div className={styles.equipmentTab}>
             <div className={styles.equipmentHeader}>
                     <span className={styles.eyebrow}>Inventory / Tools</span>
                     <h2>Equipment</h2>

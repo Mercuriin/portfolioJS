@@ -1,12 +1,13 @@
 import { useState } from "react";
-import { logData, type LogType } from "./LogData";
+import { logData, type LogFilterOption, type LogType } from "./LogData";
 import { LogDetails } from "./LogDetails";
 import { LogList } from "./LogList";
 import styles from "./LogTab.module.css";
 import { Button } from "../../../../../components/ui/Button";
+import { List, GraduationCap, BriefcaseBusiness, Lightbulb, Icon } from "lucide-react";
 
 type FilterControlsProps = {
-    filters: (LogType | "all")[];
+    filters: LogFilterOption[];
     activeFilter: LogType | "all";
     onFilterChange: (filter: LogType | "all") => void;
 };
@@ -16,6 +17,13 @@ export function LogTab() {
     const [selectedLogId, setSelectedLogId] = useState<string>(
         logData[0]?.id ?? ""
     );
+
+    const logFilters: LogFilterOption[] = [
+        { id: "all", label: "All", icon: List },
+        { id: "work", label: "Work", icon: BriefcaseBusiness },
+        { id: "education", label: "Education", icon: GraduationCap },
+        { id: "personal", label: "Personal", icon: Lightbulb },
+    ];
 
     const filteredLogs = activeFilter === "all"
         ? logData
@@ -44,12 +52,12 @@ export function LogTab() {
                     <h2>Log</h2>
                 </div>
                 <FilterControls
-                    filters={filters}
+                    filters={logFilters}
                     activeFilter={activeFilter}
                     onFilterChange={setActiveFilter}
                 />
             </div>
-            
+
             <div className={styles.logBody}>
                 <LogList
                     logs={filteredLogs}
@@ -71,18 +79,29 @@ export function FilterControls({
 }: FilterControlsProps) {
     return (
         <div className={styles.filterBar}>
-            {filters.map((filter) => (
-                <Button
-                    key={filter}
-                    onClick={() => onFilterChange(filter)}
-                    className={`
+            {filters.map((filter) => {
+                const FilterIcon = filter.icon;
+
+                return (
+                    <Button
+                        key={filter.id}
+                        onClick={() => onFilterChange(filter.id)}
+                        className={`
                         ${styles.filterButton}
-                        ${activeFilter === filter ? styles.selected : ""}
+                        ${activeFilter === filter.id ? styles.selected : ""}
                     `}
-                >
-                    {filter}
-                </Button>
-            ))}
+                    >
+                        {
+                            FilterIcon && (
+                                <span className={styles.filterIcon}>
+                                    <FilterIcon size={24} />
+                                </span>
+                            )
+                        }
+                        {filter.label}
+                    </Button>
+                );
+            })}
         </div>
     )
 }
