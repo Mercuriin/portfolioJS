@@ -1,7 +1,6 @@
 import { Button } from "../../../../../components/ui/Button";
 import styles from "./EquipmentCategoryNavigation.module.css";
 import type { EquipmentCategory, CategoryOption } from "./EquipmentData";
-import { Layers } from "lucide-react";
 
 type EquipmentCategoryNavigationProps = {
     categories: CategoryOption[];

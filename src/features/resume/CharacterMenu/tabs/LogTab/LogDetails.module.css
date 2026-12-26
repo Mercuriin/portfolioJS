@@ -141,15 +141,6 @@
     text-transform: uppercase;
 }
 
-.logBody {
-    display: grid;
-    grid-template-columns: minmax(220px, 0.75fr) minmax(0, 1.75fr);
-    gap: 16px;
-    flex: 1;
-    min-height: 0;
-    padding: 16px;
-}
-
 .skillList {
     display: flex;
     flex-wrap: wrap;

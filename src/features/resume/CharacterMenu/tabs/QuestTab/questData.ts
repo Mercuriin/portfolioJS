@@ -1,4 +1,12 @@
+import type { LucideIcon } from "lucide-react";
+
 export type QuestStatus = "active" | "planned" | "completed";
+
+export type QuestFilterOption = {
+    id: QuestStatus | "all",
+    label: string,
+    icon?: LucideIcon,
+}
 
 export type QuestObjective = {
     id: string,
