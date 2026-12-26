@@ -43,3 +43,21 @@
     min-height: 0;
     padding: 16px;
 }
+
+@media (max-width: 640px) {
+    .equipmentTab {
+        height: auto;
+        min-height: 0;
+    }
+
+    .equipmentHeader {
+        padding: 20px 16px;
+    }
+
+    .content {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        min-height: 0;
+    }
+}
