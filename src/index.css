@@ -106,6 +106,17 @@ a:focus-visible {
   background: var(--color-accent);
 }
 
+.pageContainer {
+  width: var(--page-width);
+  margin-inline: auto;
+}
+
+@media (max-width: 640px){
+  .pageContainer {
+    width: calc(100% - 32px);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,

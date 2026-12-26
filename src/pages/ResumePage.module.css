@@ -1,10 +1,11 @@
-.heroSection {
-    min-height: 100vh;
+.resumePage {
+    width: 100%;
     min-height: 100svh;
-    display: flex;
-    flex-direction: column;
+    min-width: 100svh;
+    overflow-x: clip;
 }
 
+.heroSection,
 .characterSection {
     min-height: 100vh;
     min-height: 100svh;

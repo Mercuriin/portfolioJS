@@ -17,6 +17,8 @@
     white-space: nowrap;
     cursor: pointer;
 
+    flex: 0 0 auto;
+
     transition: 
         color 180ms ease,
         background-color 180ms ease;
