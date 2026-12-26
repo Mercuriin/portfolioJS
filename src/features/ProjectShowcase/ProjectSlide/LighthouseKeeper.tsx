@@ -1,5 +1,5 @@
 import { Anchor } from "../../../components/ui/Anchor";
-import artwork from "../../../assets/lighthouse_keeper_ai_placeholder.png";
+import artwork from "../../../assets/the_light_must_never_fade_ai_placeholder.png";
 
 export function LighthouseKeeperSlide() {
     return (

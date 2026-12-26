@@ -1,12 +1,13 @@
 import { useState } from "react";
 import styles from "./QuestsTab.module.css";
-import { questData, type QuestStatus } from "./questData";
+import { questData, type QuestFilterOption, type QuestStatus } from "./questData";
 import { Button } from "../../../../../components/ui/Button";
 import { QuestList } from "./QuestList";
 import { QuestDetails } from "./QuestDetails";
+import { List, Clock, CircleCheckBig, Sprout } from "lucide-react";
 
 type FilterControlsProps = {
-    filters: (QuestStatus | "all")[];
+    filters: QuestFilterOption[];
     activeFilter: QuestStatus | "all";
     onFilterChange: (filter: QuestStatus | "all") => void;
 };
@@ -24,6 +25,13 @@ export function QuestsTab() {
     const selectedQuest = filteredQuests.find(
         (quest) => quest.id === selectedQuestId
     );
+
+    const questFilters: QuestFilterOption[] = [
+        { id: "all", label: "All", icon: List },
+        { id: "active", label: "Active", icon: Clock },
+        { id: "completed", label: "Completed", icon: CircleCheckBig },
+        { id: "planned", label: "Planned", icon: Sprout },
+    ];
 
     const filters: (QuestStatus | "all")[] = [
         "all",
@@ -45,7 +53,7 @@ export function QuestsTab() {
                 </div>
 
                 <FilterControls
-                    filters={filters}
+                    filters={questFilters}
                     activeFilter={activeFilter}
                     onFilterChange={setActiveFilter}
                 />
@@ -69,20 +77,30 @@ export function FilterControls({
     activeFilter,
     onFilterChange,
 }: FilterControlsProps) {
-    return(
+    return (
         <div className={styles.filterBar}>
-            {filters.map((filter) => (
-                <Button
-                    key={filter}
-                    onClick={() => onFilterChange(filter)}
-                    className={`
+            {filters.map((filter) => {
+                const FilterIcon = filter.icon;
+                return (
+                    <Button
+                        key={filter.id}
+                        onClick={() => onFilterChange(filter.id)}
+                        className={`
                         ${styles.filterButton}
-                        ${activeFilter === filter ? styles.selected : ""}
+                        ${activeFilter === filter.id ? styles.selected : ""}
                     `}
-                >
-                    {filter}
-                </Button>
-            ))}
+                    >
+                        {
+                            FilterIcon && (
+                                <span className={styles.filterIcon}>
+                                    <FilterIcon size={24} />
+                                </span>
+                            )
+                        }
+                        {filter.id}
+                    </Button>
+                )
+            })}
         </div>
     )
 }

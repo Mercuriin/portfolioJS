@@ -1,4 +1,12 @@
+import type { LucideIcon } from "lucide-react";
+
 export type LogType = "work" | "education" | "personal"
+
+export type LogFilterOption = {
+    id: LogType | "all",
+    label: string,
+    icon?: LucideIcon,
+}
 
 export type LogEntry = {
     id: string;

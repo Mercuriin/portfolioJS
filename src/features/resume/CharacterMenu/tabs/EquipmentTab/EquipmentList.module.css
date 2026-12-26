@@ -1,8 +1,39 @@
-.itemList {
+/* .itemList {
     display: flex;
     flex-direction: column;
     gap: 4px;
     background: var(--color-background);
+} */
+
+.itemList {
+    display: flex;
+    flex-direction: column;
+
+    min-height: 0;
+    overflow-y: auto;
+    overflow-x: hidden;
+    gap: 4px;
+    
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-border-hover) transparent;
+    background: var(--color-background);
+}
+
+.itemList::-webkit-scrollbar {
+    width: 6px;
+}
+
+.itemList::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.itemList::-webkit-scrollbar-thumb {
+    background: var(--color-border-hover);
+    border-radius: 6px;
+}
+
+.itemList::-webkit-scrollbar-thumb:hover {
+    background: var(--color-muted);
 }
 
 .item {
@@ -74,4 +105,10 @@
         transparent 0%,
         var(--color-surface) 100%
     );
+}
+
+.itemIcon {
+    padding: 0px;
+    width: 20px;
+    height: 20px;
 }

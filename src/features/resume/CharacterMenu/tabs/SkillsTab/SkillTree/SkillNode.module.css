@@ -33,14 +33,14 @@
 }
 
 .skill {
-    width: 48px;
-    height: 48px;
+    width: 56px;
+    height: 56px;
     border-radius: 50%;
 }
 
 .perk {
-    width: 32px;
-    height: 32px;
+    width: 48px;
+    height: 48px;
     transform: rotate(45deg);
     border-radius: 4px;
 }
