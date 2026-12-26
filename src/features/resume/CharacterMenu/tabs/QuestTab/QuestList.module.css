@@ -63,7 +63,7 @@
 
 .questTitle {
     font-size: 13px;
-    font-weight: 600;
+    font-weight: 600px;
 }
 
 .questStatus {
@@ -80,3 +80,8 @@
     outline-offset: 2px;
 }
 
+@media (max-width: 640px) {
+    .questList {
+        overflow: visible;
+    }
+}

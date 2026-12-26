@@ -6,7 +6,8 @@ import { CharacterMenu } from "../features/resume/CharacterMenu/CharacterMenu";
 
 export function ResumePage() {
     return(
-        <main className="site-shell">
+        <div className="pageContainer">
+        <main className={styles.resumePage}>
             <section className={styles.heroSection}>
                 <SiteHeader/>
                 <CharacterHero/>
@@ -16,5 +17,6 @@ export function ResumePage() {
             </section>
             <SiteFooter/>
         </main>
+        </div>
     )
 }

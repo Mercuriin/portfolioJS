@@ -19,7 +19,6 @@
     overflow-y: auto;
     overflow-x: hidden;
     gap: 4px;
-    
     scrollbar-width: thin;
     scrollbar-color: var(--color-border-hover) transparent;
     background: var(--color-background);
