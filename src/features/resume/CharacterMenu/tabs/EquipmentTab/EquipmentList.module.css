@@ -16,6 +16,7 @@
     
     scrollbar-width: thin;
     scrollbar-color: var(--color-border-hover) transparent;
+
     background: var(--color-background);
 }
 
@@ -45,7 +46,6 @@
     width: 100%;
     padding: 14px 16px;
 
-    border: 1px solid linear-gradient(var(--color-border));
     border-radius: 2px;
     background: var(--color-background);
     color: var(--color-text);
@@ -111,4 +111,11 @@
     padding: 0px;
     width: 20px;
     height: 20px;
+}
+
+@media (max-width: 640px) {
+    .itemList {
+        max-height: 220px;
+        overflow-y: auto;
+    }
 }

@@ -38,3 +38,29 @@
     border-color: var(--color-accent-subtle);
     color: var(--color-accent);
 }
+
+.categoryIcon {
+    flex-shrink: 0;
+}
+
+@media (max-width: 640px) {
+    .categoryBar {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 6px;
+        padding: 8px 16px;
+    }
+
+    .categoryBar .categoryButton {
+        width: 100%;
+        min-width: 0;
+        justify-content: flex-start;
+        gap: 8px;
+        padding: 10px 12px;
+        font-size: 11px;
+    }
+
+    /* Let the All category span the full row */
+    .categoryBar .categoryButton:first-child {
+        grid-column: 1 / -1;
+    }
+}

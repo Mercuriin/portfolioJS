@@ -11,7 +11,7 @@
 
 .equipmentDetails,
 .emptyState {
-    min-height: 420px;
+    min-height: 0;
     box-sizing: border-box;
     background: var(--color-surface);
     padding: 16px;
@@ -137,4 +137,15 @@
     font-family: var(--font-mono);
     font-size: 10px;
     letter-spacing: 0.3px;
+}
+
+@media (max-width: 640px) {
+    .detailsBody {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 24px;
+    }
+
+    .detailsIcon {
+        min-height: 120px;
+    }
 }

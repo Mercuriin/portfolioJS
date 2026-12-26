@@ -28,7 +28,7 @@ export function EquipmentCategoryNavigation({
                         ${activeCategory === category.id ? styles.selected : ""}    
                     `}
                     >
-                        {CategoryIcon && <CategoryIcon/>}
+                        {CategoryIcon && <CategoryIcon size={20}/>}
                         {category.label}
                     </Button>
                 );

@@ -35,7 +35,7 @@
     color: var(--color-text);
     font-family: var(--font-mono);
     font-size: 24px;
-    font-weight: 600;
+    font-weight: 600px;
     line-height: 1.2;
     letter-spacing: 0.8px;
     /* text-transform: uppercase; */
@@ -129,6 +129,7 @@
 .filterIcon svg {
     width: 18px;
     height: 18px;
+    flex-shrink: 0;
 }
 
 @media (max-width: 640px) {
@@ -141,7 +142,7 @@
         flex-direction: column;
         align-items: flex-start;
         gap: 16px;
-        padding: 16px;
+        padding: 20px 16px;
     }
 
     .filterBar {
@@ -152,12 +153,12 @@
         width: 100%;
     }
 
-    .filterBar .filterButton {
+    /* .filterBar .filterButton {
         justify-content: center;
         min-width: 0;
         font-size: 10px;
         padding: 8px;
-    }
+    } */
 
     .questBody {
         display: flex;
