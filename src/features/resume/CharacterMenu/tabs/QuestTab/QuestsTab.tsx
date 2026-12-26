@@ -37,7 +37,7 @@ export function QuestsTab() {
     }
 
     return(
-        <div className={styles.questWindow}>
+        <div className={styles.questTab}>
             <div className={styles.questHeader}>
                 <div className={styles.questHeading}>
                     <span className={styles.eyebrow}>Journal / Objectives</span>

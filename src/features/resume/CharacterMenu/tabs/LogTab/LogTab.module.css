@@ -1,10 +1,24 @@
-.logHeader {
+.logTab {
     display: flex;
     flex-direction: column;
+    /* gap: 16px; */
+    min-height: 420px;
+    height: 90svh;
+}
+
+.logHeader {
+    display: flex;
+    align-items: center;
     justify-content: space-between;
-    gap: 4px;
+    gap: 24px;
     padding: 20px 16px;
     border-bottom: 1px solid var(--color-border);
+}
+
+.logHeading {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
 }
 
 .eyebrow {
@@ -16,7 +30,7 @@
     text-transform: uppercase;
 }
 
-.logHeader h2 {
+.logHeading h2 {
     margin: 0;
     color: var(--color-text);
     font-family: var(--font-mono);
@@ -27,11 +41,47 @@
     /* text-transform: uppercase; */
 }
 
-.content {
+.logBody {
     display: grid;
     grid-template-columns: minmax(220px, 0.75fr) minmax(0, 1.75fr);
     gap: 16px;
     flex: 1;
     min-height: 0;
     padding: 16px;
+}
+
+.filterBar {
+    display: grid;
+    grid-auto-columns: 110px;
+    grid-auto-flow: column;
+    gap: 8px;
+    width: fit-content;
+}
+
+.filterBar .filterButton {
+    display: flex;
+    padding: 8px 12px;
+    background: var(--color-background);
+    color: var(--color-muted);
+    border-color: var(--color-border);
+
+    font-family: var(--font-mono);
+    text-transform: uppercase;
+    font-size: 12px;
+    letter-spacing: 0.8px;
+}
+
+.filterBar .filterButton:hover {
+    background: var(--color-background);
+}
+
+.filterBar .filterButton:active {
+    background: var(--color-accent-subtle);
+    color: var(--color-text);
+}
+
+.filterBar .filterButton.selected {
+    background: var(--color-accent-soft);
+    border-color: var(--color-accent-subtle);
+    color: var(--color-accent);
 }
