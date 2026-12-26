@@ -1,8 +1,4 @@
 .questTab {
-
-}
-
-.questWindow {
     display: flex;
     flex-direction: column;
     /* gap: 16px; */
@@ -54,17 +50,42 @@
 }
 
 .questList {
-    display: flex;
+    min-height: 0;
+    overflow-y: auto;
+    overflow-x: hidden;
+    
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-border-hover) transparent;
+    /* display: flex;
     flex-direction: column;
     gap: 12px;
     min-width: 0px;
-    background: var(--color-background);
+    background: var(--color-background); */
+}
+
+.questList::-webkit-scrollbar {
+    width: 6px;
+}
+
+.questList::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.questList::-webkit-scrollbar-thumb {
+    background: var(--color-border-hover);
+    border-radius: 6px;
+}
+
+.questList::-webkit-scrollbar-thumb:hover {
+    background: var(--color-muted);
 }
 
 .filterBar {
-    display: flex;
-    justify-content: flex-start;
-    gap: 4px;
+    display: grid;
+    grid-auto-columns: 110px;
+    grid-auto-flow: column;
+    gap: 8px;
+    width: fit-content;
 }
 
 .filterBar .filterButton {
