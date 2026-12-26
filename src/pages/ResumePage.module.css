@@ -1,7 +1,7 @@
 .resumePage {
     width: 100%;
     min-height: 100svh;
-    min-width: 100svh;
+    min-width: 0;
     overflow-x: clip;
 }
 
