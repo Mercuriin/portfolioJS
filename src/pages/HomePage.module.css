@@ -1,0 +1,39 @@
+html {
+    scroll-snap-type: y proximity;
+    scroll-behavior: smooth;
+}
+
+/* .homePage {
+
+} */
+
+.heroSection {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 80px;
+    align-items: center;
+    padding: 100px 0 110px;
+    scroll-snap-align: start;
+}
+
+.workSection {
+    padding: 55px 0 100px;
+    border-top: 1px solid var(--color-border);
+    scroll-snap-align: start;
+}
+
+@media (max-width: 850px) {
+    .heroSection {
+        grid-template-columns: 1fr 0.8fr;
+        gap: 35px;
+        padding: 75px 0;
+    }
+}
+
+@media (max-width: 600px) {
+    .heroSection {
+        grid-template-columns: 1fr;
+        gap: 45px;
+        padding: 65px 0;
+    }
+}

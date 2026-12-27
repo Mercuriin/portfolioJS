@@ -53,7 +53,7 @@ function FeaturedWork() {
 
 export function HomePage() {
   return (
-    <div className="site-shell">
+    <div className="pageContainer">
       <SiteHeader />
 
       <main>
