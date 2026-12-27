@@ -7,16 +7,16 @@ import { CharacterMenu } from "../features/resume/CharacterMenu/CharacterMenu";
 export function ResumePage() {
     return(
         <div className="pageContainer">
-        <main className={styles.resumePage}>
-            <section className={styles.heroSection}>
-                <SiteHeader/>
-                <CharacterHero/>
-            </section>
-            <section className={styles.characterSection}>
-                <CharacterMenu/>
-            </section>
-            <SiteFooter/>
-        </main>
+            <main className={styles.resumePage}>
+                <section className={styles.heroSection}>
+                    <SiteHeader/>
+                    <CharacterHero/>
+                </section>
+                <section className={styles.characterSection}>
+                    <CharacterMenu/>
+                </section>
+                <SiteFooter/>
+            </main>
         </div>
     )
 }
