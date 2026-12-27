@@ -12,6 +12,7 @@ import { UnderbrewedSlide } from '.././features/ProjectShowcase/ProjectSlide/Und
 import { Link } from 'react-router'
 import { SiteHeader } from '../components/layout/SiteHeader'
 import { SiteFooter } from '../components/layout/SiteFooter'
+import { ProjectShowcase } from '../features/ProjectShowcase/ProjectShowcase'
 
 function HeroSection() {
   return (
@@ -130,7 +131,7 @@ function HeroSection() {
 function FeaturedWork() {
   return (
     <section className="work-section" id="work">
-      <div className="section-heading">
+      {/* <div className="section-heading">
         <div>
           <p className="eyebrow">
             <span className="eyebrow-line" />
@@ -138,11 +139,9 @@ function FeaturedWork() {
           </p>
           <h2>Active projects<span>.</span></h2>
         </div>
+      </div> */}
 
-        {/* <span className="section-index">01 / CURRENT QUESTS</span> */}
-      </div>
-
-      <Carousel>
+      {/* <Carousel>
         <CarouselSlide title='PortfolioJS'>
           <PortfolioJSSlide/>
         </CarouselSlide>
@@ -165,7 +164,9 @@ function FeaturedWork() {
           <ElematesSlide/>
         </CarouselSlide>
         
-      </Carousel>
+      </Carousel> */}
+
+      <ProjectShowcase/>
     </section>
   )
 }
