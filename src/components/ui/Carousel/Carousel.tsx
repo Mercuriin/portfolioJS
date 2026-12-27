@@ -30,7 +30,7 @@ export function Carousel({
     const [snapBackDirection, setSnapBackDirection] = useState<"next" | "previous" | null>(null);
     const [isSnappingBack, setIsSnappingBack] = useState(false);
     const [prefersReducedMotion, setPrefersReducedMotion] = useState(
-        () => window.matchMedia("(prefers-reduces-motion: reduce").matches
+        () => window.matchMedia("(prefers-reduced-motion: reduce").matches
     );
 
     const elapsedTimeRef = useRef(0);
@@ -114,7 +114,7 @@ export function Carousel({
     }, [currentIdx, autoAdvance, slides.length, isPaused, isGrabbing, isSnappingBack, transition, goToNext]);
 
     useEffect(() => {
-        const mediaQuery = window.matchMedia("(prefers-redurced-motion: reduce)");
+        const mediaQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
         
         function handleChange(event: MediaQueryListEvent) {
             setPrefersReducedMotion(event.matches);

@@ -1,5 +1,6 @@
 .carouselSlide {
     width: 100%;
     min-height: 360px;
+    min-width: 0;
     position: relative;
 }

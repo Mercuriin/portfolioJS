@@ -1,17 +1,18 @@
 import '.././App.css'
-import { Carousel } from '.././components/ui/Carousel/Carousel'
-import { CarouselSlide } from '.././components/ui/Carousel/CarouselSlide'
+// import { Carousel } from '.././components/ui/Carousel/Carousel'
+// import { CarouselSlide } from '.././components/ui/Carousel/CarouselSlide'
 import { ProfilePanel } from '.././features/Profile/ProfilePanel'
-import { ClientFlowSlide } from '.././features/ProjectShowcase/ProjectSlide/ClientFlowSlide'
-import { ElematesSlide } from '.././features/ProjectShowcase/ProjectSlide/Elemates'
-import { LighthouseKeeperSlide } from '.././features/ProjectShowcase/ProjectSlide/LighthouseKeeper'
-import { PortfolioJSSlide } from '.././features/ProjectShowcase/ProjectSlide/PortfolioJS'
-import { RiibirthSlide } from '.././features/ProjectShowcase/ProjectSlide/RiibirthSlide'
-import { RoadBoundSlide } from '.././features/ProjectShowcase/ProjectSlide/RoadBound'
-import { UnderbrewedSlide } from '.././features/ProjectShowcase/ProjectSlide/Underbrewed'
+// import { ClientFlowSlide } from '.././features/ProjectShowcase/ProjectSlide/ClientFlowSlide'
+// import { ElematesSlide } from '.././features/ProjectShowcase/ProjectSlide/Elemates'
+// import { LighthouseKeeperSlide } from '.././features/ProjectShowcase/ProjectSlide/LighthouseKeeper'
+// import { PortfolioJSSlide } from '.././features/ProjectShowcase/ProjectSlide/PortfolioJS'
+// import { RiibirthSlide } from '.././features/ProjectShowcase/ProjectSlide/RiibirthSlide'
+// import { RoadBoundSlide } from '.././features/ProjectShowcase/ProjectSlide/RoadBound'
+// import { UnderbrewedSlide } from '.././features/ProjectShowcase/ProjectSlide/Underbrewed'
 import { Link } from 'react-router'
 import { SiteHeader } from '../components/layout/SiteHeader'
 import { SiteFooter } from '../components/layout/SiteFooter'
+import { ProjectShowcase } from '../features/ProjectShowcase/ProjectShowcase'
 
 function HeroSection() {
   return (
@@ -130,7 +131,7 @@ function HeroSection() {
 function FeaturedWork() {
   return (
     <section className="work-section" id="work">
-      <div className="section-heading">
+      {/* <div className="section-heading">
         <div>
           <p className="eyebrow">
             <span className="eyebrow-line" />
@@ -138,11 +139,9 @@ function FeaturedWork() {
           </p>
           <h2>Active projects<span>.</span></h2>
         </div>
+      </div> */}
 
-        {/* <span className="section-index">01 / CURRENT QUESTS</span> */}
-      </div>
-
-      <Carousel>
+      {/* <Carousel>
         <CarouselSlide title='PortfolioJS'>
           <PortfolioJSSlide/>
         </CarouselSlide>
@@ -165,7 +164,9 @@ function FeaturedWork() {
           <ElematesSlide/>
         </CarouselSlide>
         
-      </Carousel>
+      </Carousel> */}
+
+      <ProjectShowcase/>
     </section>
   )
 }

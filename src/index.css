@@ -15,6 +15,7 @@
   --color-surface: #111a25;
   --color-surface-raised: #172331;
   --color-surface-hover: #05488b;
+  --color-overlay: rgb(11 16 24 / 65%);
 
   /* Text */
   --color-text: #e7edf3;
@@ -30,6 +31,9 @@
   /* Borders */
   --color-border: #263545;
   --color-border-hover: #304761;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
 
   /* Typography */
   --font-body: 'DM Sans', sans-serif;
