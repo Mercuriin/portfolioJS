@@ -73,4 +73,27 @@ export const projects: Project[] = [
         },
         disclaimer: "AI-generated artwork - not representative of the final game. Just for shamelessly generating attention."
     },
+    {
+        id: "lighthouse",
+        title: "The Light must never fade",
+        category: "game-development",
+        status: "paused",
+        description:
+            "A game about maintaining a Lighthouse. Tend to the light, log traveling vessels and manage your resources." +
+            "But beware, the night and fog hide secrets that might better be avoided." +
+            "Can you hold on or will madness consume you?",
+        artwork: lighthouseTitleArtwork,
+        tags: [
+            "Godot",
+            "Game Design",
+            "Game Development",
+            "3D",
+            "Shaders",
+        ],
+        featured: true,
+        links: {
+            // github: "https://github.com/Mercuriin/roadbound-gamejam",
+        },
+        disclaimer: "AI-generated artwork - not representative of the final game. Just for shamelessly generating attention."
+    },
 ]
