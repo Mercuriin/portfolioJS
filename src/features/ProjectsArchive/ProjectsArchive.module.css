@@ -75,13 +75,26 @@
 }
 
 @media (max-width: 760px) {
-    .archiveItem {
+    .archiveItem,
+    .archiveItem.reversed {
         grid-template-columns: minmax(0, 1fr);
         gap: 20px;
     }
 
-    .reversed {
-        direction: ltr;
+    .archiveItem > :first-child,
+    .archiveItem > :last-child,
+    .archiveItem.reversed > :first-child,
+    .archiveItem.reversed > :last-child {
+        grid-column: 1;
+        grid-row: auto;
+    }
+
+    .projectGrid {
+        gap: 40px;
+    }
+
+    .projectSection {
+        gap: 24px;
     }
 }
 
@@ -89,5 +102,15 @@
     .projectGrid {
         grid-template-columns: minmax(0, 1fr);
         gap: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .projectGrid {
+        gap: 32px;
+    }
+
+    .sectionHeader h2 {
+        font-size: 18px;
     }
 }
