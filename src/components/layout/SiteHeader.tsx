@@ -1,6 +1,5 @@
 import styles from './SiteHeader.module.css';
 import { NavLink } from "react-router";
-import { Anchor } from "../ui/Anchor";
 
 export function SiteHeader() {
   return (

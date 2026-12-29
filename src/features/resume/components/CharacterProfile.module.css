@@ -1,0 +1,90 @@
+.profile {
+    min-width: 0;
+}
+
+.profileContent {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.identity {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.identityInfo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    min-width: 0;
+}
+
+.descriptor {
+    font-family: var(--font-mono);
+    font-size: 10px;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    color: var(--color-muted);
+}
+
+.name {
+    margin: 0;
+    font-size: 28px;
+    color: var(--color-text);
+    overflow-wrap: anywhere;
+}
+
+.className {
+    font-size: 14px;
+    color: var(--color-muted);
+}
+
+.specialization {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding-top: 16px;
+    border-top: 1px solid var(--color-border);
+}
+
+.specialization h2 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.focusTags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.objective {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 12px;
+    border-left: 2px solid var(--color-active);
+    background: var(--color-surface);
+}
+
+.objective p {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.6;
+    color: var(--color-text);
+}
+
+.profileFooter {
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px 16px;
+    font-family: var(--font-mono);
+    font-size: 9px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    color: var(--color-muted);
+}

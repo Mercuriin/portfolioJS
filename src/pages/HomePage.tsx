@@ -46,7 +46,7 @@ function HeroSection() {
 
 function FeaturedWork() {
   return (
-    <section className="work-section" id="work">
+    <section className={styles.workSection} id="work">
       <ProjectShowcase/>
     </section>
   )

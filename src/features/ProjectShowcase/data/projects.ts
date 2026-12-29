@@ -3,6 +3,7 @@ import riibirthTitleArtwork from "../../../assets/riibirth_placeholder_ai_artwor
 import roadboundTitleArtwork from "../../../assets/Roadbound_ai_placeholder.png";
 import lighthouseTitleArtwork from "../../../assets/the_light_must_never_fade_ai_placeholder.png";
 import underbrewedTitleArtwork from "../../../assets/underbrewed_ai_placeholder.png";
+import portfolioJSScreenshot from "../../../assets/portfolioJS_placeholder_art.png";
 
 export const projects: Project[] = [
     {
@@ -113,5 +114,27 @@ export const projects: Project[] = [
             // github: "https://github.com/Mercuriin/roadbound-gamejam",
         },
         disclaimer: "AI-generated artwork - not representative of the final game. Just for shamelessly generating attention."
+    },
+    {
+        id: "portfolioJS",
+        title: "portfolioJS",
+        category: "web-development",
+        status: "in-development",
+        description:
+            "You're looking at it right now, it's my very own Portfolio. " + 
+            "What are you waiting for? " +
+            "Go on and explore whatever you can! Who knows, " +
+            "there might be some secret interactions and hidden features.",
+        artwork: portfolioJSScreenshot,
+        tags: [
+            "React",
+            "TypeScript",
+            "CSS",
+        ],
+        featured: true,
+        links: {
+            github: "https://github.com/Mercuriin/portfolioJS",
+        },
+        //disclaimer: "AI-generated artwork - not representative of the final game. Just for shamelessly generating attention."
     },
 ]
