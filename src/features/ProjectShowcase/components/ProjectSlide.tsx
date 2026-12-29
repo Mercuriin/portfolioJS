@@ -45,7 +45,7 @@ export function ProjectSlide({
                     ))}
                 </div>
 
-                {project.links.github ? (
+                {project.links?.github ? (
                     <Anchor
                         className={styles.projectLink}
                         target="_blank"
