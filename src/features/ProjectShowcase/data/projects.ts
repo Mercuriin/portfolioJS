@@ -1,6 +1,6 @@
 import type { Project } from "./project";
 import riibirthTitleArtwork from "../../../assets/riibirth_placeholder_ai_artwork.png";
-import roadboundTitleArtwork from "../../../assets/Roadbound_ai_placeholder.png";
+import roadboundTitleArtwork from "../../../assets/roadbound_ai_placeholder.png";
 import lighthouseTitleArtwork from "../../../assets/the_light_must_never_fade_ai_placeholder.png";
 import underbrewedTitleArtwork from "../../../assets/underbrewed_ai_placeholder.png";
 import portfolioJSScreenshot from "../../../assets/portfolioJS_placeholder_art.png";
