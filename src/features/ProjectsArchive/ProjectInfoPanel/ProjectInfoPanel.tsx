@@ -1,3 +1,4 @@
+import { Icon } from "@iconify/react";
 import { Badge } from "../../../components/ui/Badge";
 import type { Project } from "../../ProjectShowcase/data/project";
 import styles from "./ProjectInfoPanel.module.css";
@@ -35,17 +36,18 @@ export function ProjectInfoPanel({
 
             <footer className={styles.footer}>
                 <div className={styles.projectLinks}>
-                    {project.links.github && (
+                    {project.links?.github && (
                         <a
                             href={project.links.github}
                             target="_blank"
                             rel="noopener noreferrer"
                             className={styles.projectLink}
                         >
-                            View Project
+                            <Icon icon="cib:github" width={20} height={20}/>
+                            Follow the Project 
                         </a>
                     )}
-                    {project.links.demo && (
+                    {project.links?.demo && (
                         <a
                             href={project.links.demo}
                             target="_blank"
@@ -55,7 +57,7 @@ export function ProjectInfoPanel({
                             View Demo
                         </a>
                     )}
-                    {project.links.website && (
+                    {project.links?.website && (
                         <a
                             href={project.links.website}
                             target="_blank"
@@ -64,6 +66,22 @@ export function ProjectInfoPanel({
                         >
                             View Website
                         </a>
+                    )}
+                    {project.links?.steam && (
+                        <a
+                            href={project.links.steam}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className={styles.projectLink}
+                        >
+                            <Icon icon={"cib:steam"} width={20} height={20}/>
+                            Get the game!
+                        </a>
+                    )}
+                    {!project.links && (
+                        <span className={styles.projectLinkEmpty}>
+                            Stay tuned for updates!
+                        </span>
                     )}
                 </div>
             </footer>

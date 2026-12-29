@@ -21,7 +21,7 @@ export type Project = {
     artwork: string,
     tags: string[],
     featured: boolean,
-    links: {
+    links?: {
         github?: string,
         demo?: string,
         steam?: string,

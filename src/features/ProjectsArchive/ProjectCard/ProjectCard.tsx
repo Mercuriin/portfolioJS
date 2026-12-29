@@ -41,7 +41,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
                 className={`${styles.cardInner} ${isFlipped ? styles.flipped : ""}`}
                 style={{
                     transform: isFlipped
-                        ? "rotateY(180deg)"
+                        ? "rotateX(180deg)"
                         : `rotateX(${rotation.x}deg) rotateY(${rotation.y}deg)`,
                 }}
             >
@@ -100,7 +100,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
                     </div>
 
                     <div className={styles.projectLinks}>
-                        {project.links.github && (
+                        {project.links?.github && (
                             <a
                                 href={project.links.github}
                                 target="_blank"
@@ -110,7 +110,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
                                 View Project
                             </a>
                         )}
-                        {project.links.demo && (
+                        {project.links?.demo && (
                             <a
                                 href={project.links.demo}
                                 target="_blank"
@@ -120,7 +120,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
                                 View Demo
                             </a>
                         )}
-                        {project.links.website && (
+                        {project.links?.website && (
                             <a
                                 href={project.links.website}
                                 target="_blank"
@@ -129,6 +129,21 @@ export function ProjectCard({ project }: ProjectCardProps) {
                             >
                                 View Website
                             </a>
+                        )}
+                        {project.links?.steam && (
+                            <a
+                                href={project.links.steam}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className={styles.projectLink}
+                            >
+                                Get the Game on Steam!
+                            </a>
+                        )}
+                        {!project.links && (
+                            <span className={styles.projectLinkEmpty}>
+                                Stay tuned for updates!
+                            </span>
                         )}
                     </div>
                 </div>
