@@ -4,6 +4,7 @@ import roadboundTitleArtwork from "../../../assets/roadbound_ai_placeholder.png"
 import lighthouseTitleArtwork from "../../../assets/the_light_must_never_fade_ai_placeholder.png";
 import underbrewedTitleArtwork from "../../../assets/underbrewed_ai_placeholder.png";
 import portfolioJSScreenshot from "../../../assets/portfolioJS_placeholder_art.png";
+import elematesTitleArtwork from "../../../assets/elemates_thumbnail.jpg";
 
 export const projects: Project[] = [
     {
@@ -87,9 +88,6 @@ export const projects: Project[] = [
             "Multiplayer",
         ],
         featured: true,
-        links: {
-            // github: "https://github.com/Mercuriin/roadbound-gamejam",
-        },
         disclaimer: "AI-generated artwork - not representative of the final game. Just for shamelessly generating attention."
     },
     {
@@ -110,9 +108,6 @@ export const projects: Project[] = [
             "Shaders",
         ],
         featured: true,
-        links: {
-            // github: "https://github.com/Mercuriin/roadbound-gamejam",
-        },
         disclaimer: "AI-generated artwork - not representative of the final game. Just for shamelessly generating attention."
     },
     {
@@ -136,5 +131,33 @@ export const projects: Project[] = [
             github: "https://github.com/Mercuriin/portfolioJS",
         },
         //disclaimer: "AI-generated artwork - not representative of the final game. Just for shamelessly generating attention."
+    },
+    {
+        id: "elemates",
+        title: "Elemates",
+        category: "game-development",
+        status: "completed",
+        description:
+            "Elemates is an action-adventure game about a rebellious girl out to prove her worth in the heroic trials of her tribe. " + 
+            "There, she finds an unlikely ally in her grumpy guide. " +
+            "As a team, prevail through the mighty god Quetzal's temple and use the Band of Humility to unleash powerful, elemental spells.",
+        longDescription:
+            "As the young girl Mayha breaks with the traditions of her tribe and supersedes her brother in the mystical trial of their god, Quetzal. " +
+            "She doesn’t expect to meet the banished god of death, Xol. " +
+            "She wants to prove her worth to the tribe. He wants to finally leave his prison and break free again. " + 
+            "While they are as different as day and night, the unlikely duo has to work together to reach their goals: " +
+            "Finish the trial of Quetzal and face the wicked god. " +
+            "Join the fantastic adventure of Elemates and accompany Xol and Mayha on their journey as they become friends and teammates during their difficult quest.",
+        artwork: elematesTitleArtwork,
+        tags: [
+            "Unity",
+            "Combat Design",
+            "Level Design",
+        ],
+        featured: true,
+        links: {
+            steam: "https://store.steampowered.com/app/2063110/Elemates/",
+        },
+        disclaimer: "AI-generated artwork - not representative of the final game. Just for shamelessly generating attention."
     },
 ]
