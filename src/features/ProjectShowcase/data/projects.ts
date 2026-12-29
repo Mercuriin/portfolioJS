@@ -1,8 +1,9 @@
 import type { Project } from "./project";
 import riibirthTitleArtwork from "../../../assets/riibirth_placeholder_ai_artwork.png";
-import roadboundTitleArtwork from "../../../assets/Roadbound_ai_inspo.png";
+import roadboundTitleArtwork from "../../../assets/roadbound_ai_placeholder.png";
 import lighthouseTitleArtwork from "../../../assets/the_light_must_never_fade_ai_placeholder.png";
 import underbrewedTitleArtwork from "../../../assets/underbrewed_ai_placeholder.png";
+import portfolioJSScreenshot from "../../../assets/portfolioJS_placeholder_art.png";
 
 export const projects: Project[] = [
     {
@@ -13,6 +14,12 @@ export const projects: Project[] = [
         description:
             "A 2D metroidvania inspired by games such as Hollow Knight, Dead Cells and Souls-likes. " +
             "Explore a world rich with lore and challenging combat, presented in hand-drawn pixel art.",
+        longDescription:
+            "Riibirth is an upcoming 2D metroidvania game that draws inspiration from classics like Hollow Knight, Dead Cells, and various Souls-likes. " + 
+            "Dive into a postapocalyptic world that has been reclaimed by nature, where you will uncover the mysteries of a fallen civilization. " +
+            "Uncover the mysterious energy called Life-Force, which has the power to both create and destroy, and learn about the tragic events that led to the downfall of this once-thriving world. " +
+            "Engage in challenging combat wielding different weapons, explore intricate environments, and experience a rich narrative that unfolds through environmental storytelling and remnants of the past. " +
+            "With hand-drawn pixel art and a captivating soundtrack, Riibirth aims to deliver an immersive gaming experience to be remembered.",
         artwork: riibirthTitleArtwork,
         tags: [
             "Godot",
@@ -36,6 +43,13 @@ export const projects: Project[] = [
             "A cozy, laid-back game about traveling from town to town." +
             "Help citizens with mundane tasks, solve quests or exploit them." +
             "Every choice comes with consequences that will be felt throughout generations to come.",
+        longDescription:
+            "Roadbound is a cozy, laid-back game that invites players to embark on a journey through a series of charming towns. " +
+            "As you travel from town to town, you'll encounter a variety of citizens, each with their own stories and needs. " +
+            "Navigate the world and make choices that will shape the fate of these communities. " +
+            "Help citizens with mundane tasks, solve quests, or exploit them for your own gain. " +
+            "Every choice you make will have consequences that ripple through the generations, shaping your legacy along the way. " +
+            "With its relaxing gameplay, Roadbound offers a unique experience that encourages players to explore, connect, and reflect on the impact of their actions.",
         artwork: roadboundTitleArtwork,
         tags: [
             "Godot",
@@ -59,6 +73,11 @@ export const projects: Project[] = [
             "A chaotic multiplayer game about brewing potions and surviving enemy waves." +
             "Beware that you are anything but alchemists, so your potions might" +
             "come with unpredictable side-effects.",
+        longDescription:
+            "Underbrewed is a chaotic multiplayer game that challenges players to brew potions and survive waves of enemies. " +
+            "In this game, players take on the role of amateur alchemists, but beware - you are anything but skilled in the art of potion-making. " +
+            "Every potion you create comes with unpredictable side-effects that can either help or hinder your progress. " +
+            "With its fast-paced gameplay and strategic depth, Underbrewed offers a unique experience that will test your skills as an alchemist.",
         artwork: underbrewedTitleArtwork,
         tags: [
             "Godot",
@@ -95,5 +114,27 @@ export const projects: Project[] = [
             // github: "https://github.com/Mercuriin/roadbound-gamejam",
         },
         disclaimer: "AI-generated artwork - not representative of the final game. Just for shamelessly generating attention."
+    },
+    {
+        id: "portfolioJS",
+        title: "portfolioJS",
+        category: "web-development",
+        status: "in-development",
+        description:
+            "You're looking at it right now, it's my very own Portfolio. " + 
+            "What are you waiting for? " +
+            "Go on and explore whatever you can! Who knows, " +
+            "there might be some secret interactions and hidden features.",
+        artwork: portfolioJSScreenshot,
+        tags: [
+            "React",
+            "TypeScript",
+            "CSS",
+        ],
+        featured: true,
+        links: {
+            github: "https://github.com/Mercuriin/portfolioJS",
+        },
+        //disclaimer: "AI-generated artwork - not representative of the final game. Just for shamelessly generating attention."
     },
 ]

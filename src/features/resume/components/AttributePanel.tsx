@@ -3,9 +3,13 @@ import { ProgressBar } from "../../../components/ui/ProgressBar";
 import { attributes } from "../data/character";
 import styles from "./AttributePanel.module.css";
 
-export function AttributePanel() {
+type AttributePanelProps = {
+    onClick?: () => void; // Optional onClick handler for the panel
+};
+
+export function AttributePanel({onClick} : AttributePanelProps) {
     return (
-        <Card className={styles.panel}>
+        <Card className={styles.panel} onClick={onClick}>
             <CardHeader>
                 <span>Character Attributes</span>
                 <span>01 / 05</span>

@@ -60,6 +60,16 @@
 
   --color-neutral: #c5d0dc;
   --color-neutral-bg: #263545;
+
+  /* Spacing */
+
+  --spacing-xxs: 4px;
+  --spacing-xs: 8px;
+  --spacing-s: 10px;
+  --spacing-md: 12px;
+  --spacing-l: 16px;
+  --spacing-xl: 24px;
+  --spacing-xxl: 32px;
 }
 
 * {
@@ -117,7 +127,7 @@ a:focus-visible {
 
 @media (max-width: 640px){
   .pageContainer {
-    width: calc(100% - 32px);
+    width: calc(100%);
   }
 }
 

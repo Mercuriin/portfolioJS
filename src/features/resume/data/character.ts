@@ -5,7 +5,17 @@ export type CharacterAttributes = {
     value: number;
 };
 
-export const character = {
+export type Character = {
+    name: string;
+    class: string;
+    specialization: string;
+    level: number;
+    status: string;
+    focus: string[];
+    objective: string;
+};
+
+export const character: Character = {
     name: "Jannick Sickel",
     class: "Web Developer",
     specialization: "Frontend Engineering",
