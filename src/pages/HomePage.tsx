@@ -1,4 +1,5 @@
 import '.././App.css'
+import styles from './HomePage.module.css'
 import { ProfilePanel } from '.././features/Profile/ProfilePanel'
 import { Link } from 'react-router'
 import { SiteHeader } from '../components/layout/SiteHeader'
@@ -7,7 +8,7 @@ import { ProjectShowcase } from '../features/ProjectShowcase/ProjectShowcase'
 
 function HeroSection() {
   return (
-    <section className="hero-section">
+    <section className={styles.heroSection}>
       <div className="hero-content">
         <p className="eyebrow">
           <span className="eyebrow-line" />
@@ -54,14 +55,14 @@ function FeaturedWork() {
 export function HomePage() {
   return (
     <div className="pageContainer">
-      <SiteHeader />
+      {/* <SiteHeader /> */}
 
       <main>
         <HeroSection />
         <FeaturedWork />
       </main>
 
-      <SiteFooter/>
+      {/* <SiteFooter/> */}
     </div>
   )
 }

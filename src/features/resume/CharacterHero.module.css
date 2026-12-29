@@ -99,6 +99,87 @@
     color: var(--color-muted);
 }
 
+.scrollButtonContainer {
+    position: absolute;
+    bottom: 24px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+.scrollButtonText {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    color: var(--color-muted);
+}
+
+.scrollButton {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+
+    box-shadow: 0 0 10px rgba(85, 217, 232, 0.35);
+
+    animation:
+        glowPulse 2.5s ease-in-out infinite;
+
+    transition: box-shadow 0.3s ease;
+}
+
+.scrollButtonContainer:hover {
+    animation:
+        idleBob 1s ease-in-out infinite;
+}
+
+.scrollButton:hover {
+    box-shadow: 0 0 24px rgba(85, 217, 232, 0.8);
+    animation:
+        glowPulse 1.2s ease-in-out infinite;
+}
+
+@keyframes glowPulse {
+    0%, 100% {
+        box-shadow: 0 0 10px rgba(85, 217, 232, 0.35);
+    }
+
+    50% {
+        box-shadow: 0 0 22px rgba(85, 217, 232, 0.75);
+    }
+}
+
+@keyframes idleBob {
+    0%, 100% {
+        transform: translate(-50%, 0);
+    }
+
+    50% {
+        transform: translate(-50%, 6px);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .scrollButton {
+        animation: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .scrollButton {
+        animation: none;
+    }
+}
+
 @media (max-width: 760px) {
     .hero {
         grid-template-columns: minmax(0, 1fr);

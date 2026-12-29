@@ -15,6 +15,7 @@ export type Project = {
     id: string,
     title: string,
     description: string,
+    longDescription?: string,
     category: ProjectCategory,
     status: ProjectStatus,
     artwork: string,

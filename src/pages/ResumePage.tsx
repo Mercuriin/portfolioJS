@@ -9,13 +9,13 @@ export function ResumePage() {
         <div className="pageContainer">
             <main className={styles.resumePage}>
                 <section className={styles.heroSection}>
-                    <SiteHeader/>
+                    {/* <SiteHeader/> */}
                     <CharacterHero/>
                 </section>
                 <section className={styles.characterSection}>
                     <CharacterMenu/>
                 </section>
-                <SiteFooter/>
+                {/* <SiteFooter/> */}
             </main>
         </div>
     )

@@ -30,10 +30,8 @@ const tabs: TabItem[] = [
 
 export function CharacterMenu() {
     return (
-        <section className={styles.characterMenu}>
-            <Tabs tabs={tabs}>
-
-            </Tabs>
+        <section id="character-menu" className={styles.characterMenu}>
+            <Tabs tabs={tabs}/>
         </section>
     )
 } 
