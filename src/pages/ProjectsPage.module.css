@@ -1,0 +1,57 @@
+.projectsPage {
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+
+    width: 100%;
+    min-width: 0;
+    padding: 100px 0 100px;
+}
+
+.pageIntro {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.eyebrow {
+    margin: 0;
+    color: var(--color-accent);
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.pageTitle {
+    margin: 0;
+    color: var(--color-text);
+    font-size: clamp(32px, 4vw, 48px);
+    font-weight: 650;
+    letter-spacing: -1.5px;
+}
+
+.pageDescription {
+    max-width: 60ch;
+    margin: 0;
+    color: var(--color-muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.archiveSections {
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+}
+
+@media (max-width: 640px) {
+    .projectsPage {
+        padding: 40px 0 64px;
+        gap: 48px;
+    }
+
+    .archiveSections {
+        gap: 56px;
+    }
+}

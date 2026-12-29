@@ -1,0 +1,122 @@
+
+.projectInfoPanel {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-width: 0;
+    height: 100%;
+    padding: 16px 4px;
+    /* background: var(--color-surface); */
+    /* border: 1px solid var(--color-border);
+    border-radius: var(--radius-md); */
+    gap: 24px;
+    transition: border-color 200ms ease;
+}
+
+.panel:hover {
+    border-color: var(--color-border-hover);
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--color-border);
+
+    font-family: var(--font-mono);
+    font-size: 10px;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    color: var(--color-muted);
+}
+
+.body {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    flex: 1;
+}
+
+.title {
+    margin: 0;
+    color: var(--color-text);
+    font-size: clamp(24px, 2.5vw, 34px);
+    font-weight: 650;
+    letter-spacing: -0.8px;
+}
+
+.description {
+    margin: 0;
+    max-width: 65ch;
+    color: var(--color-muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.projectTags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 4px;
+}
+
+.tag {
+    font-size: 10px;
+}
+
+.footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 16px;
+    border-top: 1px solid var(--color-border);
+}
+
+.projectLinks {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.projectLink {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--color-accent);
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 600;
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    transition: color 180ms ease;
+}
+
+.projectLink:hover {
+    color: var(--color-text);
+}
+
+@media (max-width: 760px) {
+    .panel {
+        padding: 20px;
+        gap: 18px;
+    }
+
+    .header {
+        font-size: 9px;
+    }
+
+    .description {
+        font-size: 13px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .panel,
+    .projectLink {
+        transition: none;
+    }
+}
