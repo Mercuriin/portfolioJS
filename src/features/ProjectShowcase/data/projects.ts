@@ -114,7 +114,7 @@ export const projects: Project[] = [
         id: "portfolioJS",
         title: "portfolioJS",
         category: "web-development",
-        status: "in-development",
+        status: "completed",
         description:
             "You're looking at it right now, it's my very own Portfolio. " + 
             "What are you waiting for? " +
@@ -158,6 +158,5 @@ export const projects: Project[] = [
         links: {
             steam: "https://store.steampowered.com/app/2063110/Elemates/",
         },
-        disclaimer: "AI-generated artwork - not representative of the final game. Just for shamelessly generating attention."
     },
 ]

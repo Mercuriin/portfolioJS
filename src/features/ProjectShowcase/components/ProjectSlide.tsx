@@ -45,7 +45,7 @@ export function ProjectSlide({
                     ))}
                 </div>
 
-                {project.links?.github ? (
+                {project.links?.github && (
                     <Anchor
                         className={styles.projectLink}
                         target="_blank"
@@ -54,9 +54,20 @@ export function ProjectSlide({
                     >
                         Follow the project ↗
                     </Anchor>
-                ) : (
-                    <span className={styles.projectLink}>
-                        Stay tuned for updates
+                )}
+                {project.links?.steam && (
+                    <a
+                        href={project.links.steam}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className={styles.projectLink}
+                    >
+                        Get the Game on Steam!
+                    </a>
+                )}
+                {!project.links && (
+                    <span className={styles.projectLinkEmpty}>
+                        Stay tuned for updates!
                     </span>
                 )}
             </div>

@@ -16,6 +16,7 @@
 
 .panel {
     min-width: 0;
+    height: 100%;
 }
 
 .scrollButtonContainer {
@@ -118,7 +119,9 @@
     }
 
     .panel.hidden {
-        display: none;
+        visibility: hidden;
+        pointer-events: none;
+        /* display: none; */
     }
 
     .scrollButtonContainer {

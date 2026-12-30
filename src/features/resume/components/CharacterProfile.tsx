@@ -4,6 +4,7 @@ import { PlayerEmblem } from "../../../components/ui/PlayerEmblem";
 // import { character } from "../data/character";
 import type { Character } from "../data/character";
 import { Badge } from "../../../components/ui/Badge";
+import { ChevronRight } from "lucide-react";
 
 type CharacterProfileProps = {
     character: Character;// Define any props if needed in the future
@@ -12,10 +13,14 @@ type CharacterProfileProps = {
 
 export function CharacterProfile({ character, onClick }: CharacterProfileProps) {
     return (
-        <Card variant="outlined" className={styles.profile} onClick={onClick}>
+        <Card variant="outlined" className={styles.characterProfile} onClick={onClick}>
                 <CardHeader>
-                    <span>Character Profile / 001</span>
-                    <Badge variant="info">{character.status}</Badge>
+                    <span>Character Profile</span>
+                    {/* <Badge variant="info">{character.status}</Badge> */}
+                    <span className={styles.mobileHint}>
+                        View Attributes
+                        <ChevronRight/>
+                    </span>
                 </CardHeader>
 
                 <CardContent>

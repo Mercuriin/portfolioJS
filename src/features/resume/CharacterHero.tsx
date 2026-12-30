@@ -26,7 +26,9 @@ export function CharacterHero() {
                     ${styles.panel} 
                     ${showAttributePanel ? "" : styles.hidden}`}
                 >
-                    <AttributePanel onClick={() => setShowAttributePanel(false)} />
+                    <AttributePanel 
+                        onClick={() => setShowAttributePanel(false)} 
+                    />
                 </div>
             </div>
             

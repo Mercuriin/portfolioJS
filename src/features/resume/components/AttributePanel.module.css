@@ -1,5 +1,9 @@
-.panel {
+.attributePanel {
     height: 100%;
+}
+
+.attributePanel:hover {
+    transform: none;
 }
 
 .attributeList {
@@ -40,4 +44,20 @@
     font-family: var(--font-mono);
     font-size: 12px;
     color: var(--color-muted);
+}
+
+.mobileHint {
+    display: none;
+}
+
+@media (max-width: 760px) {
+    .mobileHint {
+        display: flex;
+        align-items: center;
+        gap: 4px;
+        color: var(--color-accent);
+        font-family: var(--font-mono);
+        font-size: 9px;
+        text-transform: uppercase;
+    }
 }
