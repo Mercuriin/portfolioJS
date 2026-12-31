@@ -8,25 +8,74 @@ import { useState } from "react";
 import { CharacterProfile } from "./components/CharacterProfile";
 
 export function CharacterHero() {
-    const [showAttributePanel, setShowAttributePanel] = useState(false);
+    // type Panel = "profile" | "attributes";
+    type TransitionPhase = "idle" | "erasing" | "revealing";
+
+    // const [showAttributePanel, setShowAttributePanel] = useState(false);
+    const [activePanel, setActivePanel] = useState("profile");
+    const [transitionPhase, setTransitionPhase] = useState<TransitionPhase>("idle");
+
+    function handlePanelSwitch() {
+        if (transitionPhase !== "idle") return;
+
+        setTransitionPhase("erasing");
+    }
+
+    function handleAnimationEnd(event: React.AnimationEvent<HTMLDivElement>) {
+        if (event.animationName === styles.erasePanel) {
+            setActivePanel(current =>
+                current === "profile" ? "attributes" : "profile"
+            );
+
+            setTransitionPhase("revealing");
+            return;
+        }
+
+        if (event.animationName === styles.revealPanel) {
+            setTransitionPhase("idle");
+        }
+    }
 
     return (
         <section id="character-hero" className={styles.hero} aria-label="Character overview">
             <div className={styles.heroPanels}>
                 <div className={`
                     ${styles.panel} 
-                    ${showAttributePanel ? styles.hidden : ""}`}
+                    ${activePanel === "profile" ? styles.active : ""}
+                    ${transitionPhase === "erasing" && activePanel === "profile" ? styles.erasing : ""}
+                    ${transitionPhase === "revealing" && activePanel === "profile" ? styles.revealing : ""}
+                    `}
                 >
-                    <CharacterProfile 
-                        character={character}
-                        onClick={() => setShowAttributePanel(true)}
-                    />
+                    <div 
+                        className={styles.panelContent}
+                        onAnimationEnd={handleAnimationEnd}
+                    >
+                        <CharacterProfile 
+                            character={character}
+                            // onClick={() => setShowAttributePanel(true)}
+                            onClick={handlePanelSwitch}
+                        />
+                    </div>
+
+                    <span className={styles.scanline} aria-hidden="true"/>
                 </div>
                 <div className={`
                     ${styles.panel} 
-                    ${showAttributePanel ? "" : styles.hidden}`}
+                    ${activePanel === "attributes" ? styles.active : ""}
+                    ${transitionPhase === "erasing" && activePanel === "attributes" ? styles.erasing : ""}
+                    ${transitionPhase === "revealing" && activePanel === "attributes" ? styles.revealing : ""}
+                    `}
                 >
-                    <AttributePanel onClick={() => setShowAttributePanel(false)} />
+                    <div 
+                        className={styles.panelContent}
+                        onAnimationEnd={handleAnimationEnd}
+                    >
+                        <AttributePanel 
+                            // onClick={() => setShowAttributePanel(false)} 
+                            onClick={handlePanelSwitch}
+                        />
+                    </div>
+                    <span className={styles.scanline} aria-hidden="true"/>
                 </div>
             </div>
             

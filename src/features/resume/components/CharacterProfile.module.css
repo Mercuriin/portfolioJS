@@ -1,5 +1,10 @@
-.profile {
+.characterProfile {
     min-width: 0;
+    height: 100%;
+}
+
+.characterProfile:hover {
+    transform: none;
 }
 
 .profileContent {
@@ -87,4 +92,20 @@
     letter-spacing: 0.5px;
     text-transform: uppercase;
     color: var(--color-muted);
+}
+
+.mobileHint {
+    display: none;
+}
+
+@media (max-width: 760px) {
+    .mobileHint {
+        display: flex;
+        align-items: center;
+        gap: 4px;
+        color: var(--color-accent);
+        font-family: var(--font-mono);
+        font-size: 9px;
+        text-transform: uppercase;
+    }
 }

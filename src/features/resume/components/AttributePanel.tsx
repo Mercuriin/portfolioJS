@@ -1,3 +1,4 @@
+import { ChevronRight } from "lucide-react";
 import { Card, CardContent, CardHeader } from "../../../components/ui/Card/Card";
 import { ProgressBar } from "../../../components/ui/ProgressBar";
 import { attributes } from "../data/character";
@@ -9,10 +10,13 @@ type AttributePanelProps = {
 
 export function AttributePanel({onClick} : AttributePanelProps) {
     return (
-        <Card className={styles.panel} onClick={onClick}>
+        <Card className={styles.attributePanel} onClick={onClick}>
             <CardHeader>
                 <span>Character Attributes</span>
-                <span>01 / 05</span>
+                <span className={styles.mobileHint}>
+                    View Profile
+                    <ChevronRight/>
+                </span>
             </CardHeader>
 
             <CardContent>

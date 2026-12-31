@@ -622,6 +622,18 @@
   color: var(--color-accent);
 }
 
+.legal-notice {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.legal-notice a {
+  color: var(--color-subtle);
+  text-transform: uppercase;
+  font-family: var(--font-mono);
+}
+
 /* RESPONSIVE */
 
 @media (max-width: 850px) {

@@ -36,6 +36,10 @@
     .heroSection {
         grid-template-columns: 1fr;
         gap: 45px;
-        padding: 65px 0;
+        padding: 45px 0;
     }
+
+    /* .heroContent {
+
+    } */
 }
