@@ -19,6 +19,11 @@
     height: 100%;
 }
 
+.panelContent {
+    min-width: 0;
+    height: 100%;
+}
+
 .scrollButtonContainer {
     position: absolute;
     bottom: 24px;
@@ -68,8 +73,12 @@
         glowPulse 1.2s ease-in-out infinite;
 }
 
+
+
 @keyframes glowPulse {
-    0%, 100% {
+
+    0%,
+    100% {
         box-shadow: 0 0 10px rgba(85, 217, 232, 0.35);
     }
 
@@ -79,7 +88,9 @@
 }
 
 @keyframes idleBob {
-    0%, 100% {
+
+    0%,
+    100% {
         transform: translate(-50%, 0);
     }
 
@@ -101,6 +112,7 @@
 }
 
 @media (max-width: 760px) {
+
     /* .hero {
         grid-template-columns: minmax(0, 1fr);
         padding: 40px 0 48px;
@@ -114,15 +126,45 @@
     }
 
     .panel {
+        position: relative;
         grid-column: 1;
         grid-row: 1;
+        min-width: 0;
+        visibility: hidden;
+        overflow: visible;
     }
 
-    .panel.hidden {
+    .panel.active {
+        visibility: visible;
+    }
+
+    .panelContent {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        clip-path: inset(0);
+    }
+
+    .panel.erasing .panelContent {
+        animation: erasePanel 650ms ease-in-out forwards;
+    }
+
+    .panel.revealing .panelContent {
+        animation: revealPanel 650ms ease-in-out forwards;
+    }
+
+    .panel.erasing .scanline {
+        animation: scanDown 650ms ease-in-out forwards;
+    }
+
+    .panel.revealing .scanline {
+        animation: scanUp 650ms ease-in-out forwards;
+    }
+
+    /* .panel.hidden {
         visibility: hidden;
         pointer-events: none;
-        /* display: none; */
-    }
+    } */
 
     .scrollButtonContainer {
         position: fixed;
@@ -130,6 +172,47 @@
         left: 50%;
         /* transform: translateX(50%); */
         z-index: 10;
+    }
+
+    .scanline {
+        display: none;
+        position: absolute;
+        left: 0;
+        right: 0;
+        height: 2px;
+        z-index: 5;
+        pointer-events: none;
+
+        background: #e7fdff;
+        box-shadow:
+            0 0 6px 2px var(--color-accent),
+            0 0 18px 5px var(--color-accent);
+    }
+
+    .panel.erasing .scanline,
+    .panel.revealing .scanline {
+        display: block;
+    }
+
+ 
+    @keyframes scanDown {
+        from {top: 0;}
+        to {top: 100%;}
+    }
+
+    @keyframes scanUp {
+        from {top: 100%;}
+        to {top: 0;}
+    }
+
+    @keyframes erasePanel {
+        from {clip-path: inset(0 0 0 0);}
+        to {clip-path: inset(100% 0 0 0);}
+    }
+
+    @keyframes revealPanel {
+        from {clip-path: inset(100% 0 0 0);}
+        to {clip-path: inset(0 0 0 0);}
     }
 }
 
